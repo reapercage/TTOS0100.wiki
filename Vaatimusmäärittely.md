@@ -2,7 +2,7 @@
 
 ## Sisällysluettelo
 
-1. Asiakastarina
+1. [Asiakastarina](https://github.com/reapercage/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely:--Asiakastarina)
 2. Sidosryhmät ja profiilikuvaukset
 3. Sidosryhmäkuva
 4. Asiakaspolku
