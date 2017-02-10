@@ -2,16 +2,16 @@
 
 ## Sisällysluettelo
 
-* Asiakastarina
-* Sidosryhmät ja profiilikuvaukset
-* Sidosryhmäkuva
-* Asiakaspolku
-* Yleinen käyttötapaus
-* Yleiset toiminnalliset vaatimukset
-* Yleiset ei-toiminnalliset vaatimukset
-* Palvelu MockUp
-* Tärkeimmät ominaisuudet
-* Julkaisun suunnitelma
-* Palvelun/ohjelmiston arkkitehtuuri
-* Testaus ja laadunvarmistus
-* Lähteet
+1. Asiakastarina
+2. Sidosryhmät ja profiilikuvaukset
+3. Sidosryhmäkuva
+4. Asiakaspolku
+5. Yleinen käyttötapaus
+6. Yleiset toiminnalliset vaatimukset
+7. Yleiset ei-toiminnalliset vaatimukset
+8. Palvelu MockUp
+9. Tärkeimmät ominaisuudet
+10. Julkaisun suunnitelma
+11. Palvelun/ohjelmiston arkkitehtuuri
+12. Testaus ja laadunvarmistus
+13. Lähteet
