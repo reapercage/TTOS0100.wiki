@@ -21,12 +21,8 @@ Tämä on opintojakson TTOS0100 harjoitustyön etusivu.
 
 ## Tilaaja
 
-### Vastaa seuraaviin kysymyksiin!
-
-    Kuka tilaa määrittelytyön, yhteistiedot ?
 <p>Vaatimusmäärittelytyön opinnäytetyön arviontityökalua varten on tilannut Jyväskylän Ammattikorkeakoulu.</p>
 
 ## Toimittaja
 
-    Kuka tekee määrittelytyön, yhteistiedot ?
 <p>Vaatimusmäärittelytyön on tehnyt Jyväskylän Ammattikorkeakoulun valitsema toimittaja.</p>
