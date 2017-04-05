@@ -14,7 +14,7 @@ Tämä on opintojakson TTOS0100 harjoitustyön etusivu.
 ## Palvelukuvaus
 
 <p>JAMK opinnäytetyön arviontityökalun tarkoituksena on mahdollistaa sujuva opinnäytetyönarvionti kaikille arvioita tekeville lähes mitätahansa verkkoon pääsevää päätelaitetta käyttäen ja tallentaa arviot sovelluksen tietokantaa, josta niitä voi sujuvasti tarkastella jälkeenpäin. Arviontityökalun etuna paperille tehtävään arviontiin on tiedonkäsiteltävyys.
- Kaikki arviot löytyvät ja ovat tehtävissä kätevästi verkosta, eikä niitä tarvitse etsiä arkistojen kätköistä fyysisessä muodossa.</p>
+ Kaikki arviot löytyvät ja ovat tehtävissä kätevästi verkosta, eikä niitä tarvitse etsiä arkistojen kätköistä fyysisessä muodossa tai erikseen siirtää paperisesta muodosta digitaaliseen.</p>
 
 ## Tilaaja
 
