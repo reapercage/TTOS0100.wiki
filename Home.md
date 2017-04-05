@@ -6,8 +6,7 @@ Tämä on opintojakson TTOS0100 harjoitustyön etusivu.
 
 ### Mikä on tämän vaatimusmäärittelydokumentin tehtävä?
 
-<p>Tämä vaatimusmäärittely dokumentti kuvaa JAMK opinnäytetyön arviointityökalun toteutusta.</p>
-<p></p>
+<p>Tämä dokumentti kuvaa JAMK opinnäytetyön arviointityökalun toteutusta ja siltä vaadittavia ominaisuuksia. Dokumentissa kerrotaan tarkasti mitä ominaisuuksia sovellukselta vaaditaan, pohditaan etukäteen millaisia käyttö- ja testitapauksia sovellukseen liittyy, mitä pitää testata, mitkä ovat tärkeitä ominaisuuksia, mitkä ovat ominaisuuksien prioriteetit, mikä on välttämätöntä, voiko jotain jättää pois, mitä sidosryhmiä sovelluksen luomiseen ja käyttöön liittyy.</p>
 
     * Mihin se liittyy ?
     * Tärkeätä tietää/oleellista lukijalle ?
